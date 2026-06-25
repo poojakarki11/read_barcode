@@ -1,0 +1,29 @@
+HELLO FROM MAIN
+Input: sample_images\abcde.jpg
+Size: 1000x1000
+findMarkers: isolating blue channel
+findMarkers: finding contours
+Total contours: 133
+  candidate: (218.956,958.968) area=1687.5 circ=0.6399
+  candidate: (279,948.907) area=1171 circ=0.771107
+  candidate: (459.007,878.993) area=1691 circ=0.63712
+  candidate: (398.951,889.311) area=1187 circ=0.754259
+  candidate: (910.012,910.005) area=9546 circ=0.900326
+  candidate: (89.0119,910.005) area=9546 circ=0.900326
+  candidate: (518.978,868.954) area=1173.5 circ=0.766241
+  candidate: (48.96,828.958) area=1284.5 circ=0.525788
+  candidate: (779.204,108.779) area=1193.5 circ=0.770075
+  candidate: (638.87,99.0694) area=1699 circ=0.617522
+  candidate: (818.978,88.9537) area=1173.5 circ=0.766241
+  candidate: (89.0119,89.0048) area=9546 circ=0.900326
+  candidate: (679.046,48.8649) area=1179.5 circ=0.761042
+  candidate: (538.848,39.0774) area=1702 circ=0.597139
+Circular candidates: 14
+TL=(89.0119,89.0048) BL=(89.0119,910.005) BR=(910.012,910.005)
+Markers found: 3
+Warped to 940x940
+Canonical: 940x940
+Debug image: sample_images\abcde_debug.png
+decodeGrid: cellW=20 cellH=20
+Symbols: 2101
+Decoded: [ abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789.  abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxywzABCDEFGHIJKLMNOPQRSTUVXYWZ0123456789. abcdefghijklmnopqrstuvxy]
